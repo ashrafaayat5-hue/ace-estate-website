@@ -1,7 +1,6 @@
-/* ACE Estate Studio: settings. Paste your own IDs between the quotes. All of these are public IDs, not passwords. */
 window.ACE = {
-  formKey: '',     // Web3Forms access key. Turns on "Send enquiry" straight from the page.
-  bookingUrl: '',  // Google Calendar booking page link. Turns on "Pick a time".
-  ga4: '',         // Google Analytics 4, looks like G-XXXXXXXXXX
-  clarity: ''      // Microsoft Clarity project ID
+  formKey: '5152213d-61f3-41e7-8e78-129ed5694fff',
+  bookingUrl: '',
+  ga4: '',
+  clarity: ''
 };
