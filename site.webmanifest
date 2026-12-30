@@ -1,10 +1,10 @@
 {
  "name": "ACE Estate Studio",
- "short_name": "ACE Estate",
+ "short_name": "ACE Estate Studio",
  "start_url": "/",
  "display": "browser",
- "background_color": "#0b0c0b",
- "theme_color": "#0b0c0b",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "/hd/brand/apple-touch-icon.png",
